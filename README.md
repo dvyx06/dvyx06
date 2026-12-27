@@ -29,6 +29,8 @@ Data Structures and Algorithms · OOP · Operating Systems · Computer Networks 
 
 - Computer Networks and Internet Protocol (NPTEL)
 - Data Science (CodeWithHarry)
+- CertificateOfCompletion_Career Essentials in Generative AI (Microsoft and LinkedIn)
+- claude-academy-badge-ai-fluency-framework-foundations (Claude Academy)
 
 ## 📫 Reach me
 
